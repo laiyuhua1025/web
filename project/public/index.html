@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <title>校園生活交流網</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h1>校園生活交流網</h1>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div id="userInfo">-</div>
+      <button id="logoutBtn">登出</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="post-header">
+      <button class="btn-create" id="goToPost">＋ 發布貼文</button>
+      <div style="flex:1"></div>
+    </div>
+
+    <section class="filter">
+      <select id="filterCategory">
+        <option value="all">全部</option>
+        <option>學習</option>
+        <option>美食</option>
+        <option>活動</option>
+        <option>運動</option>
+        <option>日常</option>
+        <option>宿舍</option>
+      </select>
+    </section>
+
+    <section class="post-list" id="postList"></section>
+  </main>
+
+  <div id="lightbox" aria-hidden="true"><img src="" alt=""></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

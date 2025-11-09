@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <title>發布貼文｜校園生活交流網</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+  <div class="auth-box" style="width:420px;">
+    <h2>發布貼文</h2>
+    <form id="postForm" enctype="multipart/form-data">
+      <textarea id="content" placeholder="分享你的校園生活..." required style="min-height:110px;"></textarea>
+
+      <select id="city" required>
+        <option value="">選擇城市</option>
+        <option>台北市</option>
+        <option>新北市</option>
+        <option>桃園市</option>
+        <option>新竹縣</option>
+        <option>新竹市</option>
+        <option>苗栗縣</option>
+        <option>台中市</option>
+        <option>彰化縣</option>
+        <option>南投縣</option>
+        <option>雲林縣</option>
+        <option>嘉義市</option>
+        <option>嘉義縣</option>
+        <option>台南市</option>
+        <option>高雄市</option>
+        <option>屏東縣</option>
+        <option>宜蘭縣</option>
+        <option>花蓮縣</option>
+        <option>台東縣</option>
+        <option>澎湖縣</option>
+        <option>金門縣</option>
+        <option>馬祖縣</option>
+      </select>
+
+      <select id="category" required>
+        <option value="">選擇分類</option>
+        <option>學習</option>
+        <option>美食</option>
+        <option>活動</option>
+        <option>運動</option>
+        <option>日常</option>
+        <option>宿舍</option>
+      </select>
+
+      <input id="image" type="file" accept="image/*" />
+      <button type="submit">發布</button>
+    </form>
+    <p style="margin-top:10px;"><a href="index.html">回到首頁</a></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* style.css — 統一粉嫩 IG 風格 */
+* { box-sizing: border-box; margin:0; padding:0; }
+html,body { height:100%; }
+body {
+  font-family: "Noto Sans TC", "Poppins", sans-serif;
+  background: linear-gradient(135deg,#fff5f7 0%, #fff 100%);
+  color:#333;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* NAVBAR */
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 24px;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.navbar h1 { color:#e85b86; font-size:1.2rem; letter-spacing:1px; }
+.navbar #userInfo { font-weight:600; color:#555; }
+.navbar button { border:none; background:linear-gradient(135deg,#ff9fb7,#ff6f91); color:#fff; padding:8px 14px; border-radius:16px; cursor:pointer; }
+
+/* CONTAINER */
+.container { max-width:1000px; margin:30px auto; padding:0 16px; }
+
+/* AUTH PAGES (login / register) centered card */
+.auth-body {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg,#fff1f5,#fffaf8);
+}
+.auth-box {
+  width:360px;
+  background:#fff;
+  border-radius:16px;
+  padding:32px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align:center;
+}
+.auth-box h2 { color:#e85b86; margin-bottom:18px; font-size:1.4rem; }
+.auth-box input {
+  width:100%; padding:12px 14px; margin-bottom:12px; border-radius:10px; border:1px solid #ececec;
+}
+.auth-box button { width:100%; padding:12px; border:none; border-radius:12px; background:linear-gradient(135deg,#ff9fb7,#ff6f91); color:#fff; font-weight:600; cursor:pointer; }
+.auth-box p { margin-top:12px; font-size:0.9rem; color:#666; }
+
+/* HOME - post header */
+.post-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; gap:12px; }
+.btn-create { background: linear-gradient(135deg,#ff9fb7,#ff6f91); color:#fff; padding:10px 18px; border: none; border-radius:28px; cursor:pointer; box-shadow: 0 6px 18px rgba(255,111,145,0.18); }
+
+/* FILTER */
+.filter { display:flex; justify-content:flex-end; margin-bottom:14px; }
+.filter select { padding:8px 12px; border-radius:10px; border:1px solid #eee; }
+
+/* POST LIST and CARDS */
+.post-list { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:20px; }
+.post-card {
+  background:#fff; border-radius:14px; box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  overflow:hidden; transition: transform .18s ease, box-shadow .18s ease;
+}
+.post-card:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.08); }
+.post-card .card-inner { padding:14px; }
+
+/* header row */
+.post-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px; }
+.post-author { font-weight:700; color:#333; }
+.post-city { font-size:0.9rem; color:#888; margin-left:8px; font-weight:500; }
+.post-time { font-size:0.85rem; color:#aaa; }
+
+/* image preview: square */
+.post-image {
+  width:100%;
+  aspect-ratio: 1/1;        /* force square preview */
+  object-fit: cover;       /* crop to fill square like IG */
+  display:block;
+  cursor:pointer;
+  transition: transform .18s ease;
+}
+.post-image:hover { transform: scale(1.02); }
+
+/* content and meta */
+.post-content { color:#444; margin:10px 0; line-height:1.5; }
+.post-meta { display:flex; justify-content:space-between; align-items:center; color:#999; font-size:0.9rem; gap:8px; }
+
+/* buttons row */
+.post-footer { display:flex; justify-content:space-between; align-items:center; margin-top:12px; gap:8px; }
+.like-btn, .delete-btn { border:none; background:transparent; cursor:pointer; font-weight:600; color:#e85b86; }
+.delete-btn { color:#ff4c6b; }
+
+/* lightbox */
+#lightbox {
+  display:none; position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center;
+}
+#lightbox.active { display:flex; }
+#lightbox img { max-width:92%; max-height:92%; border-radius:12px; object-fit:contain; }
+
+/* small helper */
+.no-post { color:#777; text-align:center; padding:36px 0; }
+
+/* responsive tweaks */
+@media (max-width:520px) {
+  .auth-box { width:92%; padding:22px; }
+  .post-list { gap:14px; }
+}
